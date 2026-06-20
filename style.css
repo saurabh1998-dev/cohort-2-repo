@@ -10,12 +10,12 @@ html,body{
 
 h1{
   font-size: 3rem;
-  color: #fc3232;  
+  color: #b4e408;  
 }
 button{
   padding: 1rem 2rem;
   font-size: 1.5rem;
-  background-color: #fc3232;
+  background-color: #e8fc32;
   color: white;
   border: none;
   border-radius: 5px;
