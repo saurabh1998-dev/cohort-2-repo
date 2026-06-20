@@ -1,0 +1,23 @@
+html,body{
+    height:100vh;
+    width:100%;
+    display:flex;
+    justify-content:center; 
+    align-items:center;
+    flex-direction:column;
+
+}
+
+h1{
+  font-size: 3rem;
+  color: #fc3232;  
+}
+button{
+  padding: 1rem 2rem;
+  font-size: 1.5rem;
+  background-color: #fc3232;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
